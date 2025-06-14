@@ -1,17 +1,17 @@
 # Brady Lund's Publication List
 
 ## Books - Authored  
-Lund, B. D. (2025). Artificial intelligence and libraries. New York: Bloomsbury.  
+Lund, B. D. (2025). Artificial intelligence and libraries. New York: Bloomsbury. [AI for Libraries on Amazon](https://www.amazon.com/Artificial-Intelligence-Libraries-Brady-Lund/dp/B0F23RL6BH/ref=sr_1_1?sr=8-1)
 
-Lund, B. D., Agbaji, D., Bissadu, K., & Chen, H. (2023). Python for information professionals: How to design practical applications to capitalize on the data explosion. Lanham, MD: Rowman & Littlefield.  
+Lund, B. D., Agbaji, D., Bissadu, K., & Chen, H. (2023). Python for information professionals: How to design practical applications to capitalize on the data explosion. Lanham, MD: Rowman & Littlefield. [Learn Python on Amazon](https://www.amazon.com/Python-Information-Professionals-Applications-Capitalize-ebook/dp/B0C9WCKB9D/ref=sr_1_4?sr=8-4)
 
-Lund, B. D., & Beckstrom, M. A. (2022). A guide to using the anonymous web in libraries and information organizations: Enhancing patron privacy and information access. Abingdon, UK: Routledge.  
+Lund, B. D., & Beckstrom, M. A. (2022). A guide to using the anonymous web in libraries and information organizations: Enhancing patron privacy and information access. Abingdon, UK: Routledge. [Anonymous Web on Amazon](https://www.amazon.com/Guide-Using-Libraries-Information-Organizations-ebook/dp/B09R2JVG5M/ref=sr_1_7?sr=8-7)
 
-Valenti, S. J., Lund, B. D., & Beckstrom, M. A. (2022). Library patrons’ privacy: Questions and answers. Santa Barbara, CA: ABC-Clio/Libraries Unlimited.
+Valenti, S. J., Lund, B. D., & Beckstrom, M. A. (2022). Library patrons’ privacy: Questions and answers. Santa Barbara, CA: ABC-Clio/Libraries Unlimited. [Library Patrons Privacy on Amazon](https://www.amazon.com/Library-Patrons-Privacy-Questions-Answers-ebook/dp/B0C72VM9MN/ref=sr_1_6?sr=8-6)
   
-Lund, B. D. (2020). Creating accessible online instruction using universal design principles. Lanham, MD: Rowman & Littlefield.  
+Lund, B. D. (2020). Creating accessible online instruction using universal design principles. Lanham, MD: Rowman & Littlefield. [Creating Accessible Online Instruction on Amazon](https://www.amazon.com/Creating-Accessible-Instruction-Universal-Principles/dp/1538139197/ref=sr_1_5?sr=8-5) 
 
-Beckstrom, M. A., & Lund, B. D. (2019). Casting light on the dark web: A guide for safe exploration. Lanham, MD: Rowman & Littlefield.  
+Beckstrom, M. A., & Lund, B. D. (2019). Casting light on the dark web: A guide for safe exploration. Lanham, MD: Rowman & Littlefield. [Casting Light on Amazon](https://www.amazon.com/Casting-Light-Dark-Web-Exploration-ebook/dp/B07TGTMR6P/ref=sr_1_3?sr=8-3) 
 
 ## Chapters in Edited Volumes  
 Lund, B. D., Johnson, K., & Kaplan-Rakowski, R. (2024). Leveraging generative artificial intelligence to support the transition from education to employment for individuals with Autism Spectrum Disorder. In Walters, A., Transforming Special Education Through Artificial Intelligence. Hershey, PA: IGI Global.  
