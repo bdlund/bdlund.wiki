@@ -45,7 +45,7 @@ Lund, B. D., Lee, T. H., Mannuru, N. R., & Arutla, N. (2025). AI and academic in
  
 Lund, B. D., Orhan, Z., Mannuru, N. R., Bevara, N. V. K., Porter, B., Vinaih, M. K., & Bhaskara, P. (2025). Standards, frameworks, and legislation for artificial intelligence (AI) transparency. AI and Ethics. [https://doi.org/10.1007/s43681-025-00661-4 ](https://doi.org/10.1007/s43681-025-00661-4 )  
 
-Bevara, R. V. K., Lund, B. D., Mannuru, N. R., Karedla, S. P., Mohammed, Y., Kolapudi, S. T., & Mannuru, A. (2025). Prospects of retrieval augmented generation (RAG) for academic library search and retrieval. Information Technology and Libraries, accepted.  
+Bevara, R. V. K., Lund, B. D., Mannuru, N. R., Karedla, S. P., Mohammed, Y., Kolapudi, S. T., & Mannuru, A. (2025). Prospects of retrieval augmented generation (RAG) for academic library search and retrieval. Information Technology and Libraries, 44(2). [https://doi.org/10.5860/ital.v44i2.17361](https://doi.org/10.5860/ital.v44i2.17361)
 
 Bevara, R. V. K., Mannuru, N. R., Karedla, S. P., Lund, B. D., Xiao, T., Pasesm, H., Dronavalli, S. C., & Rupeshkumar, S. (2025). Resume2Vec: Transforming Applicant Tracking Systems with Intelligent Resume Embeddings for Precise Candidate Matching. Electronics, 14(4), article 794. [https://doi.org/10.3390/electronics14040794 ](https://doi.org/10.3390/electronics14040794 )  
 
